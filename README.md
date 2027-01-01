@@ -36,8 +36,9 @@ environment that you own or are explicitly authorized to test.
 
 | CVE | Research package | CVSS |
 |:----|:-----------------|:----:|
+| [CVE&#8209;2026&#8209;135274](CVE-2026-135274/) | **Apache Karaf: viewer-role console user bypasses shell ACL via Gogo reflection redirection (RCE arbitrary file write)** | **N/A** |
 
-0 of the 0 indexed packages record a bypass or incomplete-fix finding.
+0 of the 1 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
