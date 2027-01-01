@@ -36,6 +36,7 @@ environment that you own or are explicitly authorized to test.
 
 | CVE | Research package | CVSS |
 |:----|:-----------------|:----:|
+| [CVE&#8209;2026&#8209;122709](CVE-2026-122709/) | **PocSmith research package** | **8.8** |
 | [CVE&#8209;2026&#8209;135274](CVE-2026-135274/) | **Apache Karaf: viewer-role console user bypasses shell ACL via Gogo reflection redirection (RCE arbitrary file write)** | **N/A** |
 | [CVE&#8209;2026&#8209;109880](CVE-2026-109880/) | **WordPress Elementor Website Builder plugin &lt;= 4.4.3 - Cross Site Request Forgery (CSRF) vulnerability** | **N/A** |
 | [CVE&#8209;2026&#8209;77208](CVE-2026-77208/) | **Flowable through 8.0.0 Authenticated RCE via REST Variable Deserialization** | **N/A** |
@@ -47,7 +48,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;160184](CVE-2026-160184/) | **HestiaCP SSH Key Deletion v-delete-user-ssh-key os command injection** | **N/A** |
 | [CVE&#8209;2026&#8209;124757](CVE-2026-124757/) | **Needrestart: needrestart: local privilege escalation** | **N/A** |
 
-0 of the 10 indexed packages record a bypass or incomplete-fix finding.
+0 of the 11 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
