@@ -44,8 +44,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;153051](CVE-2026-153051/) | **Improper privilege management and symlink following in disk devices and ID mapping in LXD** | **N/A** |
 | [CVE&#8209;2026&#8209;10586](CVE-2026-10586/) | **Gutenberg Essential Blocks – Page Builder for Gutenberg Blocks &amp; Patterns &lt;= 6.1.3 - Authenticated (Author+) Server-Side Request Forgery** | **N/A** |
 | [CVE&#8209;2026&#8209;78003](CVE-2026-78003/) | **Mailgun for WordPress &lt;= 2.2.0 - Unauthenticated Server-Side Request Forgery (SSRF) via 'addresses' Array Keys** | **N/A** |
+| [CVE&#8209;2026&#8209;160184](CVE-2026-160184/) | **HestiaCP SSH Key Deletion v-delete-user-ssh-key os command injection** | **N/A** |
 
-0 of the 8 indexed packages record a bypass or incomplete-fix finding.
+0 of the 9 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
