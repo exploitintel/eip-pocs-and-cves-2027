@@ -40,8 +40,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;109880](CVE-2026-109880/) | **WordPress Elementor Website Builder plugin &lt;= 4.4.3 - Cross Site Request Forgery (CSRF) vulnerability** | **N/A** |
 | [CVE&#8209;2026&#8209;77208](CVE-2026-77208/) | **Flowable through 8.0.0 Authenticated RCE via REST Variable Deserialization** | **N/A** |
 | [CVE&#8209;2026&#8209;163604](CVE-2026-163604/) | **Unauthenticated RCE and SQL injection via GraphQL "relatedTo" arguments** | **N/A** |
+| [CVE&#8209;2026&#8209;102614](CVE-2026-102614/) | **Tcpreplay: Heap buffer overflow via sizeof(pointer) bounds-check bug in tcprewrite fragroute tcp\_opt module** | **N/A** |
 
-0 of the 4 indexed packages record a bypass or incomplete-fix finding.
+0 of the 5 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
