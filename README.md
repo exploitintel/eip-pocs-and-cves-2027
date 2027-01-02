@@ -55,8 +55,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;160184](CVE-2026-160184/) | **HestiaCP SSH Key Deletion v-delete-user-ssh-key os command injection** | **N/A** |
 | [CVE&#8209;2026&#8209;124757](CVE-2026-124757/) | **Needrestart: needrestart: local privilege escalation** | **N/A** |
 | [CVE&#8209;2026&#8209;156503](CVE-2026-156503/) | **TranslatePress – Translate Multilingual sites with AI Translation &lt;= 3.4.3 - Unauthenticated Account Takeover via Password Reset Link Disclo** | **N/A** |
+| [CVE&#8209;2026&#8209;97727](CVE-2026-97727/) | **ONLYOFFICE Document Server Path Traversal Leading to Arbitrary File Write** | **N/A** |
 
-0 of the 19 indexed packages record a bypass or incomplete-fix finding.
+0 of the 20 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
